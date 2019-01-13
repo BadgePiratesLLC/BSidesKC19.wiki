@@ -4,3 +4,5 @@ Don't have an CR2032 Battery Holder like this:[CR2032 Holder](https://www.digike
 
 Lets see those SAO.
 
+Images:
+![SAO](https://github.com/BadgePiratesLLC/BSidesKC19/blob/master/SAO_1.PNG)
