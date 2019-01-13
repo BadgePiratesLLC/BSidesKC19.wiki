@@ -3,3 +3,4 @@ In the Spirit of Add-Ons we have used the format of the DC26 #Badge Life Shitty 
 Don't have an CR2032 Battery Holder like this:xxx .. no worries, find the Badge Pirates as thier workshop Friday and we will have some, or anytime Saturday. 
 
 Lets see those SAO.
+
